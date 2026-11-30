@@ -1261,6 +1261,45 @@ input:focus-visible {
   margin: 0;
 }
 
+.footer-meta-bar {
+  margin-top: 18px;
+  padding: 12px 16px;
+  border-radius: 10px;
+  background: var(--bg-alt);
+  border: 1px solid var(--border);
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  color: var(--text-muted);
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+.footer-meta-icon {
+  color: var(--blue);
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+.footer-update {
+  margin: 0;
+}
+
+.footer-update strong {
+  color: var(--navy);
+  font-weight: 600;
+}
+
+.footer-update time {
+  color: var(--navy-mid);
+  font-weight: 600;
+}
+
+.footer-sep {
+  margin: 0 6px;
+  color: var(--text-light);
+}
+
 /* ---------- Subtle Scroll Reveal ---------- */
 .reveal {
   opacity: 0;

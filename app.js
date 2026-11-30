@@ -2,6 +2,12 @@
    Welles Matias de Abreu — Interatividade, Filtros de Publicações e Idioma
    ========================================================================== */
 
+const LAST_UPDATED = {
+  iso: "2026-11-30",
+  pt: "30 de novembro de 2026",
+  en: "November 30, 2026"
+};
+
 const PUBLICATIONS = [
   {
     id: "rsp-2024",
@@ -366,7 +372,9 @@ const TRANSLATIONS = {
     "contact.emailLabel": "E-mail direto",
     "contact.copied": "E-mail copiado para a área de transferência.",
     "footer.rights": "Todos os direitos reservados.",
-    "footer.note": "Brasília, Brasil · Página pública profissional e acadêmica"
+    "footer.note": "Brasília, Brasil · Página pública profissional e acadêmica",
+    "footer.updatedLabel": "Última atualização:",
+    "footer.aiNotice": "Dados públicos compilados e atualizados automaticamente por IA a partir de fontes abertas (Lattes, ORCID, Google Acadêmico, GitHub e imprensa)."
   },
   en: {
     skip: "Skip to main content",
@@ -518,7 +526,9 @@ const TRANSLATIONS = {
     "contact.emailLabel": "Direct email",
     "contact.copied": "Email copied to clipboard.",
     "footer.rights": "All rights reserved.",
-    "footer.note": "Brasília, Brazil · Public professional & academic profile"
+    "footer.note": "Brasília, Brazil · Public professional & academic profile",
+    "footer.updatedLabel": "Last updated:",
+    "footer.aiNotice": "Public data automatically compiled and updated by AI from open sources (Lattes, ORCID, Google Scholar, GitHub, and press)."
   }
 };
 
@@ -616,13 +626,24 @@ function applyLanguage(lang) {
     btn.setAttribute("aria-pressed", String(isActive));
   });
 
+  const updatedEl = document.getElementById("lastUpdatedDate");
+  if (updatedEl) {
+    updatedEl.setAttribute("datetime", LAST_UPDATED.iso);
+    updatedEl.textContent = LAST_UPDATED[lang] || LAST_UPDATED.pt;
+  }
+
   renderPublications();
 }
 
 document.addEventListener("DOMContentLoaded", () => {
-  // Ano dinâmico
+  // Ano dinâmico e data de atualização
   const yearEl = document.getElementById("year");
   if (yearEl) yearEl.textContent = String(new Date().getFullYear());
+  const updatedEl = document.getElementById("lastUpdatedDate");
+  if (updatedEl) {
+    updatedEl.setAttribute("datetime", LAST_UPDATED.iso);
+    updatedEl.textContent = LAST_UPDATED[currentLang] || LAST_UPDATED.pt;
+  }
 
   // Render inicial das publicações
   renderPublications();

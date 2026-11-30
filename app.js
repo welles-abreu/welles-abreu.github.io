@@ -10,6 +10,20 @@ const LAST_UPDATED = {
 
 const PUBLICATIONS = [
   {
+    id: "ebap-2026",
+    category: "scientific",
+    year: "2026",
+    venue: "Encontro Brasileiro de Administração Pública (EBAP 2026)",
+    title: "Análise entre a capacidade fiscal e o desenvolvimento local: assimetrias territoriais, cooperação federativa e rigidez orçamentária no Brasil",
+    authors: "Welles Matias de Abreu, Constantino Cronemberger Mendes, Thiago Silva e Souza",
+    summary: {
+      pt: "Examina como a capacidade fiscal, as assimetrias regionais e a rigidez do orçamento condicionam o desenvolvimento local e a cooperação federativa nos municípios brasileiros.",
+      en: "Examines how fiscal capacity, territorial asymmetries, and budget rigidity shape local development and intergovernmental cooperation across Brazil."
+    },
+    link: "https://scholar.google.com/scholar?q=%22An%C3%A1lise+entre+a+capacidade+fiscal+e+o+desenvolvimento+local%22+%22Welles%22",
+    linkLabel: { pt: "Ver publicação", en: "View paper" }
+  },
+  {
     id: "rsp-2024",
     category: "scientific",
     year: "2024",
@@ -166,8 +180,8 @@ const PUBLICATIONS = [
   {
     id: "jota-juros",
     category: "technical",
-    year: "JOTA",
-    venue: "Portal JOTA · Análise Econômica e Políticas Públicas",
+    year: "2026",
+    venue: "Portal JOTA · Análise Econômica e Políticas Públicas (ago. 2026)",
     title: "Como o conflito entre orçamento e juros trava a prosperidade de um país?",
     authors: "Welles Matias de Abreu, Antônio José Chatack Carmelo",
     summary: {
@@ -176,6 +190,34 @@ const PUBLICATIONS = [
     },
     link: "https://www.google.com/search?q=%22conflito+entre+or%C3%A7amento+e+juros%22+%22Welles+Matias+de+Abreu%22",
     linkLabel: { pt: "Ler análise", en: "Read analysis" }
+  },
+  {
+    id: "estadao-triade-2025",
+    category: "technical",
+    year: "2025",
+    venue: "O Estado de S. Paulo · Blog do Fausto Macedo (jun. 2025)",
+    title: "O modelo Tríade da Integridade: uma abordagem sistêmica para o combate à corrupção no Brasil",
+    authors: "Welles Matias de Abreu",
+    summary: {
+      pt: "Propõe uma visão integrada e sistêmica de integridade pública para superar ações fragmentadas de controle e fortalecer a confiança nas instituições.",
+      en: "Proposes a systemic public integrity framework to move beyond fragmented oversight and strengthen institutional trust in Brazil."
+    },
+    link: "https://www.google.com/search?q=%22Tr%C3%ADade+da+Integridade%22+%22Welles+Matias+de+Abreu%22",
+    linkLabel: { pt: "Ler artigo", en: "Read article" }
+  },
+  {
+    id: "inac-2025",
+    category: "technical",
+    year: "2025",
+    venue: "Instituto Não Aceito Corrupção (INAC) · fev. 2025",
+    title: "A transparência como pilar da democracia e instrumento de combate à corrupção",
+    authors: "Welles Matias de Abreu",
+    summary: {
+      pt: "Reflexão institucional sobre como publicidade, clareza orçamentária e controle social fortalecem a democracia e protegem o interesse público.",
+      en: "Institutional reflection on how openness, budget clarity, and civic oversight reinforce democracy and safeguard the public interest."
+    },
+    link: "https://www.google.com/search?q=%22transpar%C3%AAncia+como+pilar+da+democracia%22+%22Welles+Matias+de+Abreu%22",
+    linkLabel: { pt: "Ler texto", en: "Read piece" }
   },
   {
     id: "migalhas-gov",

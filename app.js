@@ -575,7 +575,8 @@ const TRANSLATIONS = {
     "footer.rights": "Todos os direitos reservados.",
     "footer.note": "Brasília, Brasil · Página pública profissional e acadêmica",
     "footer.updatedLabel": "Última atualização:",
-    "footer.aiNotice": "Dados públicos compilados e atualizados automaticamente por IA a partir do Currículo Lattes (CNPq), ORCID, Google Acadêmico, GitHub e imprensa."
+    "footer.aiNotice": "Dados públicos compilados e atualizados automaticamente por IA a partir do Currículo Lattes (CNPq), ORCID, Google Acadêmico, GitHub e imprensa.",
+    "footer.lgpdNotice": "Aviso LGPD (Lei nº 13.709/2018): Este site não utiliza cookies, analytics ou armazenamento local; logs técnicos podem ser registrados pelo GitHub Pages e Google Fonts. Controlador e Canal do Titular (Art. 18): Welles Matias de Abreu (wellesmatias@gmail.com | linkedin.com/in/welles-abreu)."
   },
   en: {
     skip: "Skip to main content",
@@ -734,7 +735,8 @@ const TRANSLATIONS = {
     "footer.rights": "All rights reserved.",
     "footer.note": "Brasília, Brazil · Public professional & academic profile",
     "footer.updatedLabel": "Last updated:",
-    "footer.aiNotice": "Public data automatically compiled and updated by AI from Lattes CV (CNPq), ORCID, Google Scholar, GitHub, and press."
+    "footer.aiNotice": "Public data automatically compiled and updated by AI from Lattes CV (CNPq), ORCID, Google Scholar, GitHub, and press.",
+    "footer.lgpdNotice": "LGPD Privacy Notice (Law 13.709/2018): This site uses no cookies, analytics, or local storage; technical access logs may be recorded by GitHub Pages and Google Fonts. Data Controller & Subject Channel (Art. 18): Welles Matias de Abreu (wellesmatias@gmail.com | linkedin.com/in/welles-abreu)."
   }
 };
 

@@ -647,6 +647,25 @@ input:focus-visible {
   color: var(--text-muted);
 }
 
+.edu-extra {
+  margin-top: 22px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+  display: grid;
+  gap: 8px;
+}
+
+.edu-extra p {
+  margin: 0;
+  font-size: 13.4px;
+  color: var(--text-muted);
+  line-height: 1.55;
+}
+
+.edu-extra strong {
+  color: var(--navy);
+}
+
 /* ---------- Experience & Executive Profile ---------- */
 .cards-3 {
   display: grid;

@@ -439,7 +439,7 @@ const TRANSLATIONS = {
     "stats.acad": "Pós-Doutorado na FGV EAESP, Doutorado e Mestrado na UnB, 22 orientações e 15 bancas",
     "stats.projects": "Supervisionados em cooperação internacional ambiental, além de atuação na GIFT/ONU",
     "stats.awardsVal": "8 prêmios",
-    "stats.awards": "INAC, Melhor Artigo no EnANPAD e EBAP/SBAP, Egresso Destaque UnB, RGB e Prêmios SOF",
+    "stats.awards": "INAC, Melhor Artigo no EnANPAD e EBAP/SBAP, Egresso Destaque UnB e RGB",
     "about.kicker": "Quem sou",
     "about.title": "Entre a prática do orçamento público, a ciência e o diálogo com a sociedade",
     "about.desc": "Uma trajetória construída com rigor técnico, escuta institucional e compromisso com políticas públicas que façam sentido na vida real das pessoas.",

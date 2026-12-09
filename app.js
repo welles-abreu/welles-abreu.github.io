@@ -544,7 +544,27 @@ const TRANSLATIONS = {
     "proj.p6Title": "Operação Carro-Pipa: Diagnóstico Georreferenciado e Transição Hídrica",
     "proj.p6Desc": "Estudo técnico aberto com dados oficiais (2016–2026), painel interativo e proposta de transição hídrica estruturante voltada a ampliar a segurança hídrica e otimizar o uso de recursos públicos no Semiárido.",
     "proj.p6M1": "Dados oficiais 2016–2026",
+    "proj.p6Live": "Abrir painel interativo ↗",
     "proj.p6Link": "Ver repositório público ↗",
+    "proj.repoLink": "Repositório ↗",
+    "proj.p7Tag": "Portal Temático & Curadoria",
+    "proj.p7Title": "Portal de Governança Orçamentária",
+    "proj.p7Desc": "Hub de referência sobre transparência fiscal, ciclo orçamentário brasileiro, indicadores de governança, curadoria diária automatizada, infográfico e tutorial em vídeo.",
+    "proj.p7Link": "Acessar portal ↗",
+    "proj.p8Tag": "Controle Social & Dados Abertos",
+    "proj.p8Title": "Observatório do Orçamento Cidadão",
+    "proj.p8Desc": "Monitoramento contínuo e visualização acessível de despesas públicas federais, emendas e transferências, aproximando dados orçamentários do controle social.",
+    "proj.p8Link": "Acessar observatório ↗",
+    "proj.p9Tag": "Educação Musical & Didática",
+    "proj.p9Title": "Portal Bateria para Iniciantes",
+    "proj.p9Desc": "Guia interativo gratuito com fundamentos de técnica, leitura rítmica, metrônomo e exercícios progressivos para quem está começando na bateria.",
+    "proj.p9Link": "Acessar portal ↗",
+    "proj.p10Tag": "Esporte & Regulamento Técnico",
+    "proj.p10Title": "Pedana Brasil — Trap Americano",
+    "proj.p10Desc": "Portal técnico e comunitário dedicado ao Trap Americano no Brasil, reunindo regras, cálculo de métricas, calendário e referências para praticantes.",
+    "proj.p10Link": "Acessar portal ↗",
+    "meta.title": "Welles Matias de Abreu — Governança Pública, Orçamento e Pesquisa",
+    "meta.description": "Página profissional e acadêmica de Welles Matias de Abreu: Analista de Planejamento e Orçamento (APO/SOF), Pós-Doutor (FGV EAESP), Doutor (UnB), professor, pesquisador e escritor sobre governança pública, orçamento aberto e transparência fiscal.",
     "proj.p2Tag": "Gestão Internacional & Sustentabilidade",
     "proj.p2Title": "90+ Projetos de Cooperação Internacional e Sistema APREX (MMA)",
     "proj.p2Desc": "Como Diretor de Recursos Externos em Cooperações Internacionais na área ambiental, supervisionou mais de 90 projetos financiados por organismos internacionais, estruturando o processo de gestão, o <em>Manual Técnico de Projetos de Recursos Externos</em> (2017) e o módulo de software <em>APREX</em> (2018).",
@@ -704,7 +724,27 @@ const TRANSLATIONS = {
     "proj.p6Title": "Operação Carro-Pipa: Georeferenced Diagnostic & Water Transition Plan",
     "proj.p6Desc": "Open technical study using official data (2016–2026), interactive HTML dashboard, and a structural water transition plan designed to improve water security and optimize public spending in Brazil's Semi-Arid region.",
     "proj.p6M1": "Official data 2016–2026",
+    "proj.p6Live": "Open interactive dashboard ↗",
     "proj.p6Link": "View public repository ↗",
+    "proj.repoLink": "Repository ↗",
+    "proj.p7Tag": "Thematic Hub & Curation",
+    "proj.p7Title": "Budget Governance Portal",
+    "proj.p7Desc": "Reference hub on fiscal transparency, Brazil's budget cycle, governance indicators, automated daily curation, infographic, and video tutorial.",
+    "proj.p7Link": "Open portal ↗",
+    "proj.p8Tag": "Social Accountability & Open Data",
+    "proj.p8Title": "Citizen Budget Observatory",
+    "proj.p8Desc": "Continuous monitoring and accessible visualization of federal public spending, parliamentary amendments, and transfers to support social accountability.",
+    "proj.p8Link": "Open observatory ↗",
+    "proj.p9Tag": "Music Education & Practice",
+    "proj.p9Title": "Drums Portal for Beginners",
+    "proj.p9Desc": "Free interactive guide covering drum technique fundamentals, rhythm reading, metronome tools, and progressive exercises for beginners.",
+    "proj.p9Link": "Open portal ↗",
+    "proj.p10Tag": "Sport & Technical Rules",
+    "proj.p10Title": "Pedana Brasil — American Trap",
+    "proj.p10Desc": "Technical and community portal dedicated to American Trap shooting in Brazil, featuring rules, score metrics, calendar, and references.",
+    "proj.p10Link": "Open portal ↗",
+    "meta.title": "Welles Matias de Abreu — Public Governance, Budgeting & Research",
+    "meta.description": "Professional and academic profile of Welles Matias de Abreu: Federal Planning and Budget Analyst (APO/SOF), Postdoc (FGV EAESP), PhD (UnB), professor, researcher, and author on public governance, open budgeting, and fiscal transparency.",
     "proj.p2Tag": "International Cooperation & Sustainability",
     "proj.p2Title": "90+ International Cooperation Projects & APREX System (MMA)",
     "proj.p2Desc": "As Director of External Resources for International Environmental Cooperation, supervised over 90 internationally funded projects, structuring the management workflow, the <em>Technical Manual for External Resource Projects</em> (2017), and the <em>APREX</em> software module (2018).",
@@ -755,6 +795,15 @@ function badgeClass(category) {
   return "pub-badge";
 }
 
+function esc(str) {
+  return String(str ?? "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
+}
+
 function renderPublications() {
   const grid = document.getElementById("pubGrid");
   if (!grid) return;
@@ -776,7 +825,7 @@ function renderPublications() {
   });
 
   if (items.length === 0) {
-    grid.innerHTML = `<div class="pub-empty">${TRANSLATIONS[currentLang]["pubs.empty"]}</div>`;
+    grid.innerHTML = `<div class="pub-empty">${esc(TRANSLATIONS[currentLang]["pubs.empty"])}</div>`;
     return;
   }
 
@@ -784,16 +833,16 @@ function renderPublications() {
     <article class="pub-card">
       <div>
         <div class="pub-meta">
-          <span class="${badgeClass(pub.category)}">${CATEGORY_LABELS[currentLang][pub.category]}</span>
-          <span class="pub-venue">${pub.venue} · ${pub.year}</span>
+          <span class="${esc(badgeClass(pub.category))}">${esc(CATEGORY_LABELS[currentLang][pub.category])}</span>
+          <span class="pub-venue">${esc(pub.venue)} · ${esc(pub.year)}</span>
         </div>
-        <h3 class="pub-title">${pub.title}</h3>
-        <p class="pub-authors">${pub.authors}</p>
-        <p class="pub-summary">${pub.summary[currentLang]}</p>
+        <h3 class="pub-title">${esc(pub.title)}</h3>
+        <p class="pub-authors">${esc(pub.authors)}</p>
+        <p class="pub-summary">${esc(pub.summary[currentLang])}</p>
       </div>
       <div class="pub-action">
-        <a class="pub-link" href="${pub.link}" target="_blank" rel="noopener noreferrer">
-          <span>${pub.linkLabel[currentLang]}</span>
+        <a class="pub-link" href="${esc(pub.link)}" target="_blank" rel="noopener noreferrer">
+          <span>${esc(pub.linkLabel[currentLang])}</span>
           <span aria-hidden="true">↗</span>
         </a>
       </div>
@@ -804,6 +853,20 @@ function renderPublications() {
 function applyLanguage(lang) {
   currentLang = lang;
   document.documentElement.lang = lang === "pt" ? "pt-BR" : "en";
+
+  const metaTitle = TRANSLATIONS[lang]["meta.title"];
+  const metaDesc = TRANSLATIONS[lang]["meta.description"];
+  if (metaTitle) {
+    document.title = metaTitle;
+    const ogTitle = document.querySelector('meta[property="og:title"]');
+    if (ogTitle) ogTitle.setAttribute("content", metaTitle);
+  }
+  if (metaDesc) {
+    const descEl = document.querySelector('meta[name="description"]');
+    if (descEl) descEl.setAttribute("content", metaDesc);
+    const ogDesc = document.querySelector('meta[property="og:description"]');
+    if (ogDesc) ogDesc.setAttribute("content", metaDesc);
+  }
 
   document.querySelectorAll("[data-i18n]").forEach((el) => {
     const key = el.getAttribute("data-i18n");

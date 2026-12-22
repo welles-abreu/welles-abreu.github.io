@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV One Page — Welles Matias de Abreu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    /* =========================================================================
+       CV ONE PAGE (A4 EXATO — 210mm x 297mm) · WELLES MATIAS DE ABREU
+       Fonte atualizável para geração automática em PDF (Edge/Chrome headless)
+       ========================================================================= */
+    :root {
+      --navy: #12283C;
+      --navy-mid: #1C3E5C;
+      --blue: #2A608C;
+      --blue-hover: #1E4A6E;
+      --blue-soft: #E5F0F8;
+      --blue-mist: #D5E5F3;
+      --blue-ice: #AED5F4;
+
+      --paper: #FFFFFF;
+      --sidebar-bg: #F4F8FC;
+      --bg-alt: #EDF3F9;
+      --bg-soft: #F6F9FC;
+
+      --text: #243444;
+      --text-muted: #52677B;
+      --text-light: #6F8498;
+      --border: #DCE6F0;
+      --border-strong: #C4D6E7;
+
+      --font-serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+      --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    @page {
+      size: 210mm 297mm;
+      margin: 0;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      font-family: var(--font-sans);
+      color: var(--text);
+      background: #DCE5EE;
+      hyphens: none;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .cv-page {
+      width: 210mm;
+      height: 297mm;
+      margin: 0 auto;
+      background: var(--paper);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    /* ---------- 1. Cabeçalho Executivo (36mm) ---------- */
+    .cv-header {
+      height: 36mm;
+      padding: 4.5mm 12mm;
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-mid) 100%);
+      color: #FFFFFF;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 7mm;
+      align-items: center;
+      flex-shrink: 0;
+    }
+
+    .header-kicker {
+      font-size: 6.7pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.11em;
+      color: var(--blue-ice);
+      margin: 0 0 1.3mm;
+    }
+
+    .cv-header h1 {
+      font-family: var(--font-serif);
+      font-size: 20.5pt;
+      font-weight: 700;
+      line-height: 1.05;
+      letter-spacing: -0.015em;
+      margin: 0 0 1.8mm;
+      color: #FFFFFF;
+    }
+
+    .header-headline {
+      font-size: 8.6pt;
+      font-weight: 500;
+      line-height: 1.34;
+      color: #E5F0F8;
+      margin: 0;
+      max-width: 145mm;
+    }
+
+    .header-photo {
+      width: 24mm;
+      height: 26mm;
+      border-radius: 2.6mm;
+      overflow: hidden;
+      border: 0.45mm solid rgba(255, 255, 255, 0.3);
+      background: var(--navy-mid);
+      flex-shrink: 0;
+    }
+
+    .header-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 15%;
+      display: block;
+    }
+
+    /* ---------- 2. Barra de Contatos Clicáveis (8.8mm) ---------- */
+    .cv-contact-bar {
+      height: 8.8mm;
+      padding: 0 12mm;
+      background: var(--bg-alt);
+      border-bottom: 0.35mm solid var(--border-strong);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 2.5mm;
+      flex-shrink: 0;
+    }
+
+    .contact-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 1.3mm;
+      font-size: 7.1pt;
+      font-weight: 600;
+      color: var(--navy-mid);
+      white-space: nowrap;
+    }
+
+    .contact-item svg {
+      width: 2.8mm;
+      height: 2.8mm;
+      color: var(--blue);
+      flex-shrink: 0;
+    }
+
+    /* ---------- 3. Corpo Assimétrico (64% / 36%) ---------- */
+    .cv-body {
+      flex: 1;
+      display: grid;
+      grid-template-columns: 134mm 76mm;
+      min-height: 0;
+    }
+
+    .cv-main {
+      padding: 4.4mm 6.5mm 4mm 12mm;
+      background: var(--paper);
+      display: flex;
+      flex-direction: column;
+      gap: 3.1mm;
+    }
+
+    .cv-aside {
+      padding: 4.4mm 12mm 4mm 6mm;
+      background: var(--sidebar-bg);
+      border-left: 0.3mm solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 3.8mm;
+    }
+
+    /* ---------- Títulos de Seção ---------- */
+    .sec-title {
+      font-family: var(--font-serif);
+      font-size: 9.3pt;
+      font-weight: 700;
+      color: var(--navy);
+      letter-spacing: 0.01em;
+      margin: 0 0 1.8mm;
+      padding-bottom: 0.9mm;
+      border-bottom: 0.3mm solid var(--border-strong);
+      position: relative;
+    }
+
+    .sec-title::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -0.3mm;
+      width: 10mm;
+      height: 0.7mm;
+      background: var(--blue);
+    }
+
+    /* ---------- KPIs Executivos ---------- */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.8mm;
+    }
+
+    .kpi-card {
+      background: var(--bg-soft);
+      border: 0.25mm solid var(--border);
+      border-radius: 1.5mm;
+      padding: 1.4mm 1.7mm;
+      display: flex;
+      flex-direction: column;
+      gap: 0.35mm;
+    }
+
+    .kpi-val {
+      font-family: var(--font-serif);
+      font-size: 9.1pt;
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1.1;
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .kpi-lbl {
+      font-size: 6.25pt;
+      font-weight: 500;
+      color: var(--text-muted);
+      line-height: 1.18;
+      white-space: nowrap;
+    }
+
+    /* ---------- Resumo Executivo ---------- */
+    .summary-text {
+      margin: 0;
+      font-size: 7.55pt;
+      line-height: 1.38;
+      color: var(--text);
+    }
+
+    .summary-text strong {
+      color: var(--navy);
+      font-weight: 600;
+    }
+
+    /* ---------- Experiência ---------- */
+    .exp-list {
+      display: flex;
+      flex-direction: column;
+      gap: 2.2mm;
+    }
+
+    .exp-item {
+      break-inside: avoid;
+    }
+
+    .exp-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 2.5mm;
+      margin-bottom: 0.3mm;
+    }
+
+    .exp-role {
+      font-size: 7.95pt;
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1.18;
+      margin: 0;
+    }
+
+    .exp-date {
+      font-size: 6.85pt;
+      font-weight: 600;
+      color: var(--text-muted);
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .exp-org {
+      font-size: 7.2pt;
+      font-weight: 600;
+      color: var(--blue);
+      line-height: 1.2;
+      margin: 0 0 0.8mm;
+    }
+
+    .bullet-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.7mm;
+    }
+
+    .bullet-list li {
+      position: relative;
+      padding-left: 2.8mm;
+      font-size: 7.3pt;
+      line-height: 1.3;
+      color: var(--text);
+    }
+
+    .bullet-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 1.5mm;
+      width: 1.05mm;
+      height: 1.05mm;
+      border-radius: 50%;
+      background: var(--blue);
+    }
+
+    .bullet-list strong {
+      color: var(--navy);
+      font-weight: 600;
+    }
+
+    /* ---------- Publicações & Projetos Selecionados ---------- */
+    .pub-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 1.1mm;
+    }
+
+    .pub-list li {
+      position: relative;
+      padding-left: 2.8mm;
+      font-size: 7.15pt;
+      line-height: 1.28;
+      color: var(--text);
+    }
+
+    .pub-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 1.45mm;
+      width: 1mm;
+      height: 1mm;
+      border-radius: 50%;
+      background: var(--blue);
+    }
+
+    .pub-title {
+      font-weight: 600;
+      color: var(--navy);
+    }
+
+    .pub-venue {
+      color: var(--blue);
+      font-weight: 600;
+    }
+
+    .inline-link {
+      color: var(--blue);
+      font-weight: 600;
+    }
+
+    /* ---------- Lateral: Formação (Mini-Timeline) ---------- */
+    .edu-timeline {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 2.1mm;
+    }
+
+    .edu-timeline::before {
+      content: "";
+      position: absolute;
+      left: 0.75mm;
+      top: 1.4mm;
+      bottom: 1.4mm;
+      width: 0.35mm;
+      background: var(--border-strong);
+    }
+
+    .edu-item {
+      position: relative;
+      padding-left: 4.2mm;
+    }
+
+    .edu-item::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.8mm;
+      width: 1.8mm;
+      height: 1.8mm;
+      border-radius: 50%;
+      background: var(--sidebar-bg);
+      border: 0.45mm solid var(--blue);
+    }
+
+    .edu-year {
+      font-size: 6.6pt;
+      font-weight: 700;
+      color: var(--blue);
+      line-height: 1.15;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .edu-degree {
+      font-size: 7.45pt;
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1.2;
+      margin: 0.2mm 0;
+    }
+
+    .edu-inst {
+      font-size: 6.95pt;
+      color: var(--text-muted);
+      line-height: 1.22;
+    }
+
+    /* ---------- Lateral: Competências (Chips ATS) ---------- */
+    .chip-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.2mm;
+    }
+
+    .chip {
+      display: inline-block;
+      padding: 0.85mm 1.9mm;
+      border-radius: 1.2mm;
+      background: var(--blue-soft);
+      color: var(--navy-mid);
+      font-size: 6.6pt;
+      font-weight: 600;
+      line-height: 1.15;
+    }
+
+    /* ---------- Lateral: Listas Compactas ---------- */
+    .aside-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 1.5mm;
+    }
+
+    .aside-list li {
+      position: relative;
+      padding-left: 2.8mm;
+      font-size: 7.1pt;
+      line-height: 1.32;
+      color: var(--text);
+    }
+
+    .aside-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 1.5mm;
+      width: 1mm;
+      height: 1mm;
+      border-radius: 50%;
+      background: var(--blue);
+    }
+
+    .aside-list strong {
+      color: var(--navy);
+      font-weight: 600;
+    }
+
+    .lang-box {
+      display: flex;
+      flex-direction: column;
+      gap: 1.2mm;
+      font-size: 7.05pt;
+      line-height: 1.34;
+      color: var(--text);
+    }
+
+    .lang-box p {
+      margin: 0;
+    }
+
+    .lang-box strong {
+      color: var(--navy);
+      font-weight: 600;
+    }
+
+    /* ---------- 4. Rodapé de Transparência (9.2mm) ---------- */
+    .cv-footer {
+      height: 9.2mm;
+      padding: 0 12mm;
+      background: var(--bg-soft);
+      border-top: 0.3mm solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 5mm;
+      font-size: 6.35pt;
+      color: var(--text-muted);
+      flex-shrink: 0;
+    }
+
+    .cv-footer time {
+      font-weight: 600;
+      color: var(--navy-mid);
+    }
+
+    .footer-cta {
+      white-space: nowrap;
+      color: var(--text-muted);
+    }
+
+    .footer-cta a {
+      color: var(--blue);
+      font-weight: 700;
+    }
+
+    @media print {
+      html, body {
+        width: 210mm;
+        height: 297mm;
+        background: #FFFFFF;
+      }
+      .cv-page {
+        margin: 0;
+        page-break-after: avoid;
+        break-after: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="cv-page">
+    <!-- 1. Cabeçalho Executivo -->
+    <header class="cv-header">
+      <div>
+        <p class="header-kicker">Governança Pública · Orçamento &amp; Estratégia · Pesquisa Acadêmica</p>
+        <h1>Welles Matias de Abreu</h1>
+        <p class="header-headline">
+          Analista de Planejamento e Orçamento (APO/SOF) · Pós-Doutor (FGV EAESP) · Doutor (UnB) · Professor (IBMEC). Mais de 28 anos conectando finanças públicas, governança e ciência de dados a resultados concretos para instituições e sociedade.
+        </p>
+      </div>
+      <div class="header-photo">
+        <img src="assets/welles-portrait.jpg" alt="Welles Matias de Abreu">
+      </div>
+    </header>
+
+    <!-- 2. Barra de Contatos Clicáveis -->
+    <nav class="cv-contact-bar" aria-label="Contatos e perfis">
+      <span class="contact-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+        Brasília, DF
+      </span>
+      <a class="contact-item" href="mailto:wellesmatias@gmail.com">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+        wellesmatias@gmail.com
+      </a>
+      <a class="contact-item" href="https://welles-abreu.github.io/">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+        welles-abreu.github.io
+      </a>
+      <a class="contact-item" href="https://www.linkedin.com/in/welles-abreu">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+        in/welles-abreu
+      </a>
+      <a class="contact-item" href="https://busca-cv-lattes.cnpq.br/curriculo/4517474555485897">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+        Lattes CNPq
+      </a>
+      <a class="contact-item" href="https://orcid.org/0000-0001-9612-5905">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"></circle><path d="M9 10v6M9 7.5v.5M12.5 10h2a2.5 2.5 0 0 1 0 5h-2v-5z" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+        ORCID
+      </a>
+      <a class="contact-item" href="https://github.com/welles-abreu">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .5A12 12 0 0 0 8.2 23.9c.6.1.8-.3.8-.6v-2.1c-3.3.7-4-1.6-4-1.6-.5-1.4-1.3-1.8-1.3-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg>
+        GitHub
+      </a>
+    </nav>
+
+    <!-- 3. Corpo Assimétrico (Principal 64% + Lateral 36%) -->
+    <div class="cv-body">
+      <!-- COLUNA PRINCIPAL -->
+      <main class="cv-main">
+        <!-- Faixa de KPIs -->
+        <section class="kpi-grid" aria-label="Indicadores-chave">
+          <div class="kpi-card">
+            <span class="kpi-val">28+ anos</span>
+            <span class="kpi-lbl">Carreira APO / SOF</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-val">8+ órgãos</span>
+            <span class="kpi-lbl">Liderança federal</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-val">90+ projetos</span>
+            <span class="kpi-lbl">Cooperação internac.</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-val">8 prêmios</span>
+            <span class="kpi-lbl">INAC · ANPAD · SOF</span>
+          </div>
+        </section>
+
+        <!-- Resumo Executivo -->
+        <section aria-label="Perfil Executivo">
+          <h2 class="sec-title">Perfil Executivo</h2>
+          <p class="summary-text">
+            Executivo com <strong>28+ anos na alta administração federal</strong> (APO/SOF desde 1998), liderando orçamento, planejamento estratégico, auditoria e governança em mais de oito órgãos — incluindo <strong>90+ projetos de cooperação internacional</strong> e representação do Brasil na <strong>GIFT/ONU</strong>. Pós-Doutor (FGV EAESP), Doutor (UnB) e professor (IBMEC), alia rigor técnico, dados/IA e integridade em decisões estratégicas para governos, conselhos e empresas.
+          </p>
+        </section>
+
+        <!-- Experiência Executiva e Liderança -->
+        <section aria-label="Experiência Executiva">
+          <h2 class="sec-title">Experiência Executiva e Liderança Pública</h2>
+          <div class="exp-list">
+            <article class="exp-item">
+              <div class="exp-head">
+                <h3 class="exp-role">Assessor na Diretoria de Orçamento e Finanças (Secretaria-Executiva)</h3>
+                <span class="exp-date">2023 – Atual</span>
+              </div>
+              <p class="exp-org">Ministério da Integração e do Desenvolvimento Regional (MIDR)</p>
+              <ul class="bullet-list">
+                <li>Assessoramento em orçamento, finanças e alocação eficiente para políticas de desenvolvimento regional e segurança hídrica.</li>
+                <li>Diagnósticos georreferenciados em dados abertos (2016–2026) voltados à eficiência do gasto e transição hídrica no Semiárido.</li>
+              </ul>
+            </article>
+
+            <article class="exp-item">
+              <div class="exp-head">
+                <h3 class="exp-role">Analista de Planejamento e Orçamento · Secretário-Adjunto Substituto</h3>
+                <span class="exp-date">1998 – Atual</span>
+              </div>
+              <p class="exp-org">Secretaria de Orçamento Federal (SOF / MPO) — Carreira Estruturante</p>
+              <ul class="bullet-list">
+                <li><strong>Coord.-Geral de Desenvolvimento Institucional</strong> e Diretor Substituto: liderou o planejamento estratégico da SOF (2007–2015) e manuais federais (MTO e Manual da Despesa Nacional).</li>
+                <li><strong>Representante do Brasil na GIFT</strong> (EUA, 2012–2014), contribuindo para a <strong>Resolução A/RES/67/218 da ONU</strong> e diálogos na OGP (Londres), BID e Tesouro Britânico.</li>
+                <li>Representante substituto da SOF na <strong>ENCCLA</strong> (combate à corrupção) e suplente na Comissão Gestora do SICONV.</li>
+              </ul>
+            </article>
+
+            <article class="exp-item">
+              <div class="exp-head">
+                <h3 class="exp-role">Diretor de Recursos Externos (MMA) &amp; Coord.-Geral Estratégico (IBAMA)</h3>
+                <span class="exp-date">2016 – 2023</span>
+              </div>
+              <p class="exp-org">Ministério do Meio Ambiente (MMA) · IBAMA</p>
+              <ul class="bullet-list">
+                <li>Supervisionou <strong>90+ projetos de cooperação internacional</strong> ambiental, criando o <em>Manual Técnico</em> (2017) e o sistema <strong>APREX</strong> (2018).</li>
+                <li>Coordenou assuntos estratégicos, planejamento e modernização institucional no IBAMA (2022–2023).</li>
+              </ul>
+            </article>
+
+            <article class="exp-item">
+              <div class="exp-head">
+                <h3 class="exp-role">Coord.-Geral do PPA &amp; Subsecretário Substituto de Planejamento</h3>
+                <span class="exp-date">2019 – 2020</span>
+              </div>
+              <p class="exp-org">Ministério da Economia (Secretaria de Planejamento Governamental)</p>
+              <ul class="bullet-list">
+                <li>Coordenou a formulação e integração do <strong>Plano Plurianual (PPA)</strong> federal com o orçamento, alinhando estratégia a entregas públicas.</li>
+              </ul>
+            </article>
+
+            <article class="exp-item">
+              <div class="exp-head">
+                <h3 class="exp-role">Lideranças em Auditoria, Regulação e Orçamento Setorial</h3>
+                <span class="exp-date">2000 – 2021</span>
+              </div>
+              <p class="exp-org">ANA · ANEEL · Ministério do Trabalho · Ministério da Previdência Social</p>
+              <ul class="bullet-list">
+                <li><strong>ANA (2020–2021; 2002–2005):</strong> Coordenador de Planejamento e Auditoria (riscos em sistemas hídricos) e Gerente de Orçamento.</li>
+                <li><strong>ANEEL, Trabalho e Previdência (2000–2006):</strong> Chefias em orçamento, finanças e gestão (incl. Superintendente Substituto na ANEEL).</li>
+              </ul>
+            </article>
+          </div>
+        </section>
+
+        <!-- Publicações, Livros & Projetos Selecionados -->
+        <section aria-label="Publicações e Projetos Selecionados">
+          <h2 class="sec-title">Publicações, Livros &amp; Iniciativas em Destaque</h2>
+          <ul class="pub-list">
+            <li>
+              <span class="pub-title">Shackling the Leviathan: balancing state and society powers against corruption</span> —
+              <span class="pub-venue">Public Management Review (2021)</span> · Premiado no INAC.
+            </li>
+            <li>
+              <span class="pub-title">Transparência fiscal explica a percepção da corrupção, mas Democracia importa!</span> —
+              <span class="pub-venue">RCO / FEA-USP (2021)</span> · Vencedor INAC Academia (2022).
+            </li>
+            <li>
+              <span class="pub-title">Autonomia Fiscal dos Municípios: O que explica e o que importa?</span> —
+              <span class="pub-venue">RSP / ENAP (2024)</span> · Federalismo fiscal (coautoria IPEA).
+            </li>
+            <li>
+              <span class="pub-title">Livros e Capítulos:</span> <em>Mentoring na Prática</em> (2023), <em>Código de Boas Práticas em Governança</em> (RGB, 2021), <em>Um olhar de Barnabé</em> (2020) e cap. <span class="pub-venue">Emerald (2023)</span> / <span class="pub-venue">Routledge (2018)</span>.
+            </li>
+            <li>
+              <span class="pub-title">Dados Abertos &amp; Imprensa:</span> <a class="inline-link" href="https://github.com/welles-abreu/operacao-carro-pipa-transicao-hidrica">Operação Carro-Pipa — Transição Hídrica (GitHub)</a> e colunas em <span class="pub-venue">Veja, Estadão (9+), JOTA e Migalhas</span>.
+            </li>
+          </ul>
+        </section>
+      </main>
+
+      <!-- COLUNA LATERAL -->
+      <aside class="cv-aside">
+        <!-- Formação Acadêmica -->
+        <section aria-label="Formação Acadêmica">
+          <h2 class="sec-title">Formação Acadêmica</h2>
+          <ol class="edu-timeline">
+            <li class="edu-item">
+              <div class="edu-year">2022</div>
+              <div class="edu-degree">Pós-Doutorado em Adm. Pública e Governo</div>
+              <div class="edu-inst">Fundação Getulio Vargas (FGV EAESP)</div>
+            </li>
+            <li class="edu-item">
+              <div class="edu-year">2017 · 2011</div>
+              <div class="edu-degree">Doutorado e Mestrado em Administração</div>
+              <div class="edu-inst">Universidade de Brasília (UnB)</div>
+            </li>
+            <li class="edu-item">
+              <div class="edu-year">2009 · 2002</div>
+              <div class="edu-degree">Especializações em Gestão e Orçamento</div>
+              <div class="edu-inst">ENAP (2009) e FGV (2002)</div>
+            </li>
+            <li class="edu-item">
+              <div class="edu-year">1999 · 1997</div>
+              <div class="edu-degree">Eng. Agronômica &amp; Administração</div>
+              <div class="edu-inst">Dupla Graduação — UnB e UDF</div>
+            </li>
+          </ol>
+        </section>
+
+        <!-- Competências-Chave (ATS) -->
+        <section aria-label="Competências-Chave">
+          <h2 class="sec-title">Competências-Chave</h2>
+          <div class="chip-grid">
+            <span class="chip">Governança (ISO 37000)</span>
+            <span class="chip">Orçamento Público</span>
+            <span class="chip">Planejamento (PPA)</span>
+            <span class="chip">Transparência Fiscal</span>
+            <span class="chip">Gestão de Riscos</span>
+            <span class="chip">Auditoria &amp; Integridade</span>
+            <span class="chip">Cooperação Internac.</span>
+            <span class="chip">Federalismo Fiscal</span>
+            <span class="chip">Avaliação de Políticas</span>
+            <span class="chip">IA &amp; Dados (R/Python)</span>
+          </div>
+        </section>
+
+        <!-- Docência & Atuação Científica -->
+        <section aria-label="Docência e Pesquisa">
+          <h2 class="sec-title">Docência &amp; Ciência</h2>
+          <ul class="aside-list">
+            <li><strong>Professor de Pós-Graduação</strong> no Grupo IBMEC (2021–Atual); convidado no Mestrado da FGV EAESP, ENAP, ESAF, UnB/UAB e IGCP.</li>
+            <li><strong>22 orientações</strong> concluídas e <strong>15 bancas</strong> (doutorado, mestrado e especialização — UnB, FGV, ENAP, UFV e UFRN).</li>
+            <li><strong>Revisor científico</strong> (<em>Public Management Review, Financial Accountability &amp; Management, RAP, RSP, RCO</em>) e corpo editorial (<em>ReGOV, BASE</em>).</li>
+            <li><strong>Governança voluntária:</strong> Coord. do Comitê de Governança na Prática (RGB) e colaborador do INAC.</li>
+          </ul>
+        </section>
+
+        <!-- Prêmios & Reconhecimentos -->
+        <section aria-label="Prêmios e Reconhecimentos">
+          <h2 class="sec-title">Prêmios (8 distinções)</h2>
+          <ul class="aside-list">
+            <li><strong>Prêmio Não Aceito Corrupção (INAC):</strong> Vencedor Academia (2022) e premiado na 4ª edição.</li>
+            <li><strong>3× Melhor Artigo Científico:</strong> EnANPAD (2017), SBAP (2021) e IX EBAP / FGV (2022).</li>
+            <li><strong>2× Prêmio SOF de Monografias:</strong> Menções honrosas (ENAP 2022; ESAF 2011).</li>
+            <li><strong>Mérito Institucional:</strong> Egresso Destaque PPGA-UnB (2021) e Destaque Governança RGB (2021).</li>
+          </ul>
+        </section>
+
+        <!-- Idiomas & Formação Contínua -->
+        <section aria-label="Idiomas e Atualização">
+          <h2 class="sec-title">Idiomas &amp; Atualização</h2>
+          <div class="lang-box">
+            <p><strong>Idiomas:</strong> Português (nativo) · Inglês (avançado) · Espanhol (intermediário).</p>
+            <p><strong>Atualização:</strong> IA Aplicada (ENAP, 2024), Ciência de Dados (R, Python, Power BI), AIR e Gestão Financeira (Banco Mundial).</p>
+          </div>
+        </section>
+      </aside>
+    </div>
+
+    <!-- 4. Rodapé Discreto de Transparência -->
+    <footer class="cv-footer">
+      <span>
+        Atualizado em <time datetime="2026-12-22">22/12/2026</time> · Dados públicos atualizados automaticamente por IA (Lattes, ORCID e GitHub).
+      </span>
+      <span class="footer-cta">
+        Portfólio completo (29 publicações): <a href="https://welles-abreu.github.io/">welles-abreu.github.io ↗</a>
+      </span>
+    </footer>
+  </div>
+</body>
+</html>

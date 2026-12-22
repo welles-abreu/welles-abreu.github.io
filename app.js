@@ -3,9 +3,9 @@
    ========================================================================== */
 
 const LAST_UPDATED = {
-  iso: "2026-12-05",
-  pt: "5 de dezembro de 2026",
-  en: "December 5, 2026"
+  iso: "2026-12-22",
+  pt: "22 de dezembro de 2026",
+  en: "December 22, 2026"
 };
 
 const PUBLICATIONS = [
@@ -432,6 +432,7 @@ const TRANSLATIONS = {
     "hero.ctaPubs": "Explorar publicações",
     "hero.ctaContact": "Conversar e conectar",
     "hero.ctaPrint": "Salvar resumo (PDF)",
+    "hero.ctaOnePage": "CV One Page (PDF)",
     "hero.scholar": "Google Acadêmico",
     "hero.badge": "Pós-Doutor (FGV) · Doutor (UnB)",
     "stats.career": "No serviço público federal (APO/SOF desde 1998), com lideranças em 8+ órgãos e ministérios",
@@ -439,7 +440,7 @@ const TRANSLATIONS = {
     "stats.acad": "Pós-Doutorado na FGV EAESP, Doutorado e Mestrado na UnB, 22 orientações e 15 bancas",
     "stats.projects": "Supervisionados em cooperação internacional ambiental, além de atuação na GIFT/ONU",
     "stats.awardsVal": "8 prêmios",
-    "stats.awards": "INAC, Melhor Artigo no EnANPAD e EBAP/SBAP, Egresso Destaque UnB e RGB",
+    "stats.awards": "INAC, Melhor Artigo no EnANPAD e EBAP/SBAP, Egresso Destaque UnB, RGB e Prêmios SOF",
     "about.kicker": "Quem sou",
     "about.title": "Entre a prática do orçamento público, a ciência e o diálogo com a sociedade",
     "about.desc": "Uma trajetória construída com rigor técnico, escuta institucional e compromisso com políticas públicas que façam sentido na vida real das pessoas.",
@@ -521,7 +522,7 @@ const TRANSLATIONS = {
     "awards.title": "Reconhecimentos e Prêmios Acadêmicos e Institucionais",
     "awards.a1": "<strong>Prêmio Não Aceito Corrupção (INAC, 2022 e 4ª ed.):</strong> Vencedor na categoria Academia (<em>Transparência Fiscal e Democracia</em>) e premiado na 4ª edição (<em>Algemando o Leviatã</em>).",
     "awards.a2": "<strong>Melhores Artigos Científicos (ANPAD e SBAP):</strong> Melhor Artigo em Administração Pública no <em>EnANPAD</em> (2017); Melhor Artigo sobre Transparência e Governo Aberto na <em>SBAP</em> (2021); e Melhor Artigo do GT 11 (Federalismo) no <em>IX EBAP / FGV</em> (2022).",
-    "awards.a3": "<strong>Mérito Institucional & Acadêmico:</strong> <em>Prêmio Egresso Destaque 2016–2020</em> (PPGA-UnB, 2021) e destaque pelo fomento à governança pela <em>Rede Governança Brasil (RGB, 2021)</em>.",
+    "awards.a3": "<strong>Prêmios SOF de Monografias & Mérito Institucional:</strong> Menções honrosas no <em>XI Prêmio SOF</em> (ENAP, 2022) e no <em>IV Prêmio SOF</em> (ESAF, 2011); <em>Prêmio Egresso Destaque 2016–2020</em> (PPGA-UnB, 2021) e destaque pelo fomento à governança pela <em>Rede Governança Brasil (RGB, 2021)</em>.",
     "pubs.fAll": "Todas",
     "pubs.fSci": "Artigos Científicos",
     "pubs.fBooks": "Livros & Capítulos",
@@ -544,27 +545,7 @@ const TRANSLATIONS = {
     "proj.p6Title": "Operação Carro-Pipa: Diagnóstico Georreferenciado e Transição Hídrica",
     "proj.p6Desc": "Estudo técnico aberto com dados oficiais (2016–2026), painel interativo e proposta de transição hídrica estruturante voltada a ampliar a segurança hídrica e otimizar o uso de recursos públicos no Semiárido.",
     "proj.p6M1": "Dados oficiais 2016–2026",
-    "proj.p6Live": "Abrir painel interativo ↗",
     "proj.p6Link": "Ver repositório público ↗",
-    "proj.repoLink": "Repositório ↗",
-    "proj.p7Tag": "Portal Temático & Curadoria",
-    "proj.p7Title": "Portal de Governança Orçamentária",
-    "proj.p7Desc": "Hub de referência sobre transparência fiscal, ciclo orçamentário brasileiro, indicadores de governança, curadoria diária automatizada, infográfico e tutorial em vídeo.",
-    "proj.p7Link": "Acessar portal ↗",
-    "proj.p8Tag": "Controle Social & Dados Abertos",
-    "proj.p8Title": "Observatório do Orçamento Cidadão",
-    "proj.p8Desc": "Monitoramento contínuo e visualização acessível de despesas públicas federais, emendas e transferências, aproximando dados orçamentários do controle social.",
-    "proj.p8Link": "Acessar observatório ↗",
-    "proj.p9Tag": "Educação Musical & Didática",
-    "proj.p9Title": "Portal Bateria para Iniciantes",
-    "proj.p9Desc": "Guia interativo gratuito com fundamentos de técnica, leitura rítmica, metrônomo e exercícios progressivos para quem está começando na bateria.",
-    "proj.p9Link": "Acessar portal ↗",
-    "proj.p10Tag": "Esporte & Regulamento Técnico",
-    "proj.p10Title": "Pedana Brasil — Trap Americano",
-    "proj.p10Desc": "Portal técnico e comunitário dedicado ao Trap Americano no Brasil, reunindo regras, cálculo de métricas, calendário e referências para praticantes.",
-    "proj.p10Link": "Acessar portal ↗",
-    "meta.title": "Welles Matias de Abreu — Governança Pública, Orçamento e Pesquisa",
-    "meta.description": "Página profissional e acadêmica de Welles Matias de Abreu: Analista de Planejamento e Orçamento (APO/SOF), Pós-Doutor (FGV EAESP), Doutor (UnB), professor, pesquisador e escritor sobre governança pública, orçamento aberto e transparência fiscal.",
     "proj.p2Tag": "Gestão Internacional & Sustentabilidade",
     "proj.p2Title": "90+ Projetos de Cooperação Internacional e Sistema APREX (MMA)",
     "proj.p2Desc": "Como Diretor de Recursos Externos em Cooperações Internacionais na área ambiental, supervisionou mais de 90 projetos financiados por organismos internacionais, estruturando o processo de gestão, o <em>Manual Técnico de Projetos de Recursos Externos</em> (2017) e o módulo de software <em>APREX</em> (2018).",
@@ -612,6 +593,7 @@ const TRANSLATIONS = {
     "hero.ctaPubs": "Explore publications",
     "hero.ctaContact": "Connect & talk",
     "hero.ctaPrint": "Save summary (PDF)",
+    "hero.ctaOnePage": "One-Page CV (PDF)",
     "hero.scholar": "Google Scholar",
     "hero.badge": "Postdoc (FGV) · PhD (UnB)",
     "stats.career": "In Brazil's federal civil service (APO/SOF since 1998), with leadership roles across 8+ ministries and agencies",
@@ -619,7 +601,7 @@ const TRANSLATIONS = {
     "stats.acad": "Postdoc at FGV EAESP; PhD & MSc at UnB; 22 supervised theses/monographs & 15 academic committees",
     "stats.projects": "Supervised across international environmental cooperation, plus Brazilian representation at GIFT/UN",
     "stats.awardsVal": "8 awards",
-    "stats.awards": "INAC, Best Paper at EnANPAD & EBAP/SBAP, UnB Distinguished Alumni & RGB",
+    "stats.awards": "INAC, Best Paper at EnANPAD & EBAP/SBAP, UnB Distinguished Alumni, RGB & SOF Awards",
     "about.kicker": "Who I am",
     "about.title": "Bridging public budgeting practice, research evidence, and public dialogue",
     "about.desc": "A career built on technical rigor, institutional listening, and commitment to public policies that make a concrete difference in people's lives.",
@@ -701,7 +683,7 @@ const TRANSLATIONS = {
     "awards.title": "Academic & Institutional Awards",
     "awards.a1": "<strong>Não Aceito Corrupção Award (INAC, 2022 & 4th ed.):</strong> Winner in the Academia category (<em>Fiscal Transparency & Democracy</em>) and 4th edition honoree (<em>Shackling the Leviathan</em>).",
     "awards.a2": "<strong>Best Scientific Papers (ANPAD & SBAP):</strong> Best Public Administration Paper at <em>EnANPAD</em> (2017); Best Paper on Transparency & Open Government at <em>SBAP</em> (2021); and Best Paper in GT 11 (Federalism) at <em>IX EBAP / FGV</em> (2022).",
-    "awards.a3": "<strong>Institutional & Academic Distinctions:</strong> <em>Distinguished Alumni 2016–2020</em> (PPGA-UnB, 2021); and Governance Merit recognition from <em>Rede Governança Brasil (RGB, 2021)</em>.",
+    "awards.a3": "<strong>SOF Monograph Awards & Institutional Distinctions:</strong> Honorable mentions at the <em>XI SOF Award</em> (ENAP, 2022) and <em>IV SOF Award</em> (ESAF, 2011); <em>Distinguished Alumni 2016–2020</em> (PPGA-UnB, 2021); and Governance Merit recognition from <em>Rede Governança Brasil (RGB, 2021)</em>.",
     "pubs.fAll": "All",
     "pubs.fSci": "Peer-Reviewed Papers",
     "pubs.fBooks": "Books & Chapters",
@@ -724,27 +706,7 @@ const TRANSLATIONS = {
     "proj.p6Title": "Operação Carro-Pipa: Georeferenced Diagnostic & Water Transition Plan",
     "proj.p6Desc": "Open technical study using official data (2016–2026), interactive HTML dashboard, and a structural water transition plan designed to improve water security and optimize public spending in Brazil's Semi-Arid region.",
     "proj.p6M1": "Official data 2016–2026",
-    "proj.p6Live": "Open interactive dashboard ↗",
     "proj.p6Link": "View public repository ↗",
-    "proj.repoLink": "Repository ↗",
-    "proj.p7Tag": "Thematic Hub & Curation",
-    "proj.p7Title": "Budget Governance Portal",
-    "proj.p7Desc": "Reference hub on fiscal transparency, Brazil's budget cycle, governance indicators, automated daily curation, infographic, and video tutorial.",
-    "proj.p7Link": "Open portal ↗",
-    "proj.p8Tag": "Social Accountability & Open Data",
-    "proj.p8Title": "Citizen Budget Observatory",
-    "proj.p8Desc": "Continuous monitoring and accessible visualization of federal public spending, parliamentary amendments, and transfers to support social accountability.",
-    "proj.p8Link": "Open observatory ↗",
-    "proj.p9Tag": "Music Education & Practice",
-    "proj.p9Title": "Drums Portal for Beginners",
-    "proj.p9Desc": "Free interactive guide covering drum technique fundamentals, rhythm reading, metronome tools, and progressive exercises for beginners.",
-    "proj.p9Link": "Open portal ↗",
-    "proj.p10Tag": "Sport & Technical Rules",
-    "proj.p10Title": "Pedana Brasil — American Trap",
-    "proj.p10Desc": "Technical and community portal dedicated to American Trap shooting in Brazil, featuring rules, score metrics, calendar, and references.",
-    "proj.p10Link": "Open portal ↗",
-    "meta.title": "Welles Matias de Abreu — Public Governance, Budgeting & Research",
-    "meta.description": "Professional and academic profile of Welles Matias de Abreu: Federal Planning and Budget Analyst (APO/SOF), Postdoc (FGV EAESP), PhD (UnB), professor, researcher, and author on public governance, open budgeting, and fiscal transparency.",
     "proj.p2Tag": "International Cooperation & Sustainability",
     "proj.p2Title": "90+ International Cooperation Projects & APREX System (MMA)",
     "proj.p2Desc": "As Director of External Resources for International Environmental Cooperation, supervised over 90 internationally funded projects, structuring the management workflow, the <em>Technical Manual for External Resource Projects</em> (2017), and the <em>APREX</em> software module (2018).",
@@ -795,15 +757,6 @@ function badgeClass(category) {
   return "pub-badge";
 }
 
-function esc(str) {
-  return String(str ?? "")
-    .replace(/&/g, "&amp;")
-    .replace(/</g, "&lt;")
-    .replace(/>/g, "&gt;")
-    .replace(/"/g, "&quot;")
-    .replace(/'/g, "&#39;");
-}
-
 function renderPublications() {
   const grid = document.getElementById("pubGrid");
   if (!grid) return;
@@ -825,7 +778,7 @@ function renderPublications() {
   });
 
   if (items.length === 0) {
-    grid.innerHTML = `<div class="pub-empty">${esc(TRANSLATIONS[currentLang]["pubs.empty"])}</div>`;
+    grid.innerHTML = `<div class="pub-empty">${TRANSLATIONS[currentLang]["pubs.empty"]}</div>`;
     return;
   }
 
@@ -833,16 +786,16 @@ function renderPublications() {
     <article class="pub-card">
       <div>
         <div class="pub-meta">
-          <span class="${esc(badgeClass(pub.category))}">${esc(CATEGORY_LABELS[currentLang][pub.category])}</span>
-          <span class="pub-venue">${esc(pub.venue)} · ${esc(pub.year)}</span>
+          <span class="${badgeClass(pub.category)}">${CATEGORY_LABELS[currentLang][pub.category]}</span>
+          <span class="pub-venue">${pub.venue} · ${pub.year}</span>
         </div>
-        <h3 class="pub-title">${esc(pub.title)}</h3>
-        <p class="pub-authors">${esc(pub.authors)}</p>
-        <p class="pub-summary">${esc(pub.summary[currentLang])}</p>
+        <h3 class="pub-title">${pub.title}</h3>
+        <p class="pub-authors">${pub.authors}</p>
+        <p class="pub-summary">${pub.summary[currentLang]}</p>
       </div>
       <div class="pub-action">
-        <a class="pub-link" href="${esc(pub.link)}" target="_blank" rel="noopener noreferrer">
-          <span>${esc(pub.linkLabel[currentLang])}</span>
+        <a class="pub-link" href="${pub.link}" target="_blank" rel="noopener noreferrer">
+          <span>${pub.linkLabel[currentLang]}</span>
           <span aria-hidden="true">↗</span>
         </a>
       </div>
@@ -854,25 +807,11 @@ function applyLanguage(lang) {
   currentLang = lang;
   document.documentElement.lang = lang === "pt" ? "pt-BR" : "en";
 
-  const metaTitle = TRANSLATIONS[lang]["meta.title"];
-  const metaDesc = TRANSLATIONS[lang]["meta.description"];
-  if (metaTitle) {
-    document.title = metaTitle;
-    const ogTitle = document.querySelector('meta[property="og:title"]');
-    if (ogTitle) ogTitle.setAttribute("content", metaTitle);
-  }
-  if (metaDesc) {
-    const descEl = document.querySelector('meta[name="description"]');
-    if (descEl) descEl.setAttribute("content", metaDesc);
-    const ogDesc = document.querySelector('meta[property="og:description"]');
-    if (ogDesc) ogDesc.setAttribute("content", metaDesc);
-  }
-
   document.querySelectorAll("[data-i18n]").forEach((el) => {
     const key = el.getAttribute("data-i18n");
     const val = TRANSLATIONS[lang][key];
     if (!val) return;
-    if (el.id === "printCvBtn") {
+    if (el.id === "printCvBtn" || el.id === "onePageCvLink") {
       const span = el.querySelector("span");
       if (span) span.textContent = val;
       return;

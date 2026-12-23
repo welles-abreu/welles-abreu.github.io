@@ -3,9 +3,9 @@
    ========================================================================== */
 
 const LAST_UPDATED = {
-  iso: "2026-12-22",
-  pt: "22 de dezembro de 2026",
-  en: "December 22, 2026"
+  iso: "2026-12-23",
+  pt: "23 de dezembro de 2026",
+  en: "December 23, 2026"
 };
 
 const PUBLICATIONS = [
